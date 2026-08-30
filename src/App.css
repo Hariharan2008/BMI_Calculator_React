@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef3f8;
+  color: #1e293b;
+}
+
+/* Main page */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+}
+
+/* Calculator card */
+.card {
+  width: 100%;
+  max-width: 430px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.12);
+  border: 1px solid #e2e8f0;
+}
+
+/* Heading */
+.card h1 {
+  font-size: 36px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* Description */
+.card > p {
+  font-size: 16px;
+  color: #64748b;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* Labels */
+label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 8px;
+  margin-top: 16px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s ease;
+  background: #f8fafc;
+}
+
+input:focus {
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* Error message */
+.error {
+  margin-top: 12px;
+  color: #dc2626;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Result section */
+.result {
+  margin: 25px 0;
+  padding: 25px;
+  background: #f1f5f9;
+  border-radius: 15px;
+}
+
+.result h2 {
+  font-size: 52px;
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+
+.result p {
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.result h3 {
+  font-size: 24px;
+  color: #16a34a;
+}
+
+/* Secondary button */
+.secondary {
+  background: #475569;
+  margin-top: 12px;
+}
+
+.secondary:hover {
+  background: #334155;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+}
+
+/* Mobile responsive */
+@media (max-width: 500px) {
+  .container {
+    padding: 20px;
+  }
+
+  .card {
+    padding: 30px 22px;
+  }
+
+  .card h1 {
+    font-size: 30px;
+  }
+
+  .result h2 {
+    font-size: 44px;
+  }
+}
